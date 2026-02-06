@@ -46,9 +46,9 @@ export function Navbar() {
           </div>
 
           <div className="hidden md:flex items-center space-x-4">
-            <a href="tel:+919876543210" className="flex items-center text-sm text-gray-600 hover:text-blue-600">
+            <a href="tel:+9194006526" className="flex items-center text-sm text-gray-600 hover:text-blue-600">
               <Phone className="mr-2 h-4 w-4" />
-              +91 98765 43210
+              +91 94040 06526
             </a>
             <Button asChild className="bg-gradient-to-r from-blue-600 to-blue-800 hover:from-blue-700 hover:to-blue-900">
               <Link href="/contact">Get a Quote</Link>
@@ -84,9 +84,9 @@ export function Navbar() {
               </Link>
             ))}
             <div className="pt-4 pb-2 border-t">
-              <a href="tel:+919876543210" className="flex items-center px-3 py-2 text-sm text-gray-600">
+              <a href="tel:+9194006526" className="flex items-center px-3 py-2 text-sm text-gray-600">
                 <Phone className="mr-2 h-4 w-4" />
-                +91 98765 43210
+                +91 94040 06526
               </a>
               <Button asChild className="w-full mt-2 bg-gradient-to-r from-blue-600 to-blue-800">
                 <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)}>

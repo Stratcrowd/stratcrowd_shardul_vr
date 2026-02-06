@@ -22,10 +22,10 @@ export function CTASection() {
           <Button
             size="lg"
             variant="outline"
-            className="border-white text-white hover:bg-white/10"
+            className="bg-green-600 border-green-600 hover:bg-green-700 text-white hover:border-green-700"
             asChild
           >
-            <Link href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">
+            <Link href="https://wa.me/9194006526" target="_blank" rel="noopener noreferrer">
               WhatsApp Us
             </Link>
           </Button>

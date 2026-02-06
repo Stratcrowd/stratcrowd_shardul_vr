@@ -46,8 +46,8 @@ export default function ContactPage() {
                 </div>
                 <h3 className="font-bold text-gray-900 mb-2">Call Us</h3>
                 <p className="text-gray-600 text-sm">
-                  <a href="tel:+919876543210" className="hover:text-blue-600">
-                    +91 98765 43210
+                  <a href="tel:+9194006526" className="hover:text-blue-600">
+                    +91 94040 06526
                   </a>
                   <br />
                   <span className="text-xs text-gray-500">Mon-Sat, 9 AM - 6 PM</span>
@@ -127,7 +127,7 @@ export default function ContactPage() {
                   For urgent matters outside business hours, please reach out via WhatsApp.
                 </p>
                 <a
-                  href="https://wa.me/919876543210"
+                  href="https://wa.me/9194006526"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block mt-4 text-green-600 font-semibold hover:text-green-700"
