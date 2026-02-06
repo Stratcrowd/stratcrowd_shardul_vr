@@ -3,9 +3,16 @@
 import { useEffect } from 'react'
 import Script from 'next/script'
 
+declare global {
+  interface Window {
+    gtag: (command: string, id: string, config?: Record<string, unknown>) => void
+    dataLayer: Record<string, unknown>[]
+  }
+}
+
 export function Analytics() {
   useEffect(() => {
-    if (typeof window !== 'undefined' && window.gtag) {
+    if (typeof window !== 'undefined' && window.gtag && process.env.NEXT_PUBLIC_GA_ID) {
       window.gtag('config', process.env.NEXT_PUBLIC_GA_ID)
     }
   }, [])

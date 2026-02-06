@@ -1,7 +1,7 @@
 import { Metadata } from 'next'
 import { Card, CardContent } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
-import { MapPin, Mail, Phone, Award, Users, Target, Heart } from 'lucide-react'
+import { MapPin, Mail, Phone, Award, Users, Target, Heart, MessageCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'About Us - StratCrowd Digital Marketing Agency',

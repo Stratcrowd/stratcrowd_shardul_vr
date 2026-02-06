@@ -26,6 +26,12 @@ export function ContactFormSection() {
     setIsSubmitting(true)
     setError('')
 
+    if (!supabase) {
+      setError('Supabase is not configured. Please add environment variables.')
+      setIsSubmitting(false)
+      return
+    }
+
     try {
       const { data, error } = await supabase
         .from('contact_submissions')
